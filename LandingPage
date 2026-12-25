@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forex Learning Hub</title>
+
+  <!-- Meta Pixel: Add your Pixel code here later -->
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #030b1a;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1050px;
+      margin: auto;
+      padding: 18px;
+    }
+
+    .hero-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      margin: 0 auto 22px;
+    }
+
+    .telegram-btn {
+      display: block;
+      width: 100%;
+      max-width: 440px;
+      margin: 18px auto;
+      padding: 17px 20px;
+      background: #229ED9;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: bold;
+      border-radius: 10px;
+      box-shadow: 0 5px 18px rgba(34, 158, 217, 0.25);
+      transition: 0.2s;
+    }
+
+    .telegram-btn:hover {
+      background: #168ac3;
+      transform: translateY(-2px);
+    }
+
+    .promoted-label {
+      margin-top: 30px;
+      margin-bottom: 12px;
+      color: #f6c928;
+      font-size: 14px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .contact-btn {
+      display: block;
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto 30px;
+      padding: 16px 20px;
+      background: #1769e0;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 19px;
+      font-weight: bold;
+      border-radius: 10px;
+      transition: 0.2s;
+    }
+
+    .contact-btn:hover {
+      background: #0d55bd;
+      transform: translateY(-2px);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin: 35px 0;
+    }
+
+    .feature {
+      padding: 22px 12px;
+      background: #0c1930;
+      border: 1px solid #263b5b;
+      border-radius: 12px;
+    }
+
+    .feature h3 {
+      color: #f6c928;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .feature p {
+      color: #d2d9e6;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    footer {
+      padding: 22px 10px;
+      color: #aab5c8;
+      font-size: 12px;
+      line-height: 1.6;
+      border-top: 1px solid #263b5b;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 10px;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .telegram-btn,
+      .contact-btn {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- Your Forex Image -->
+    <img
+      src="61960.png"
+      alt="Forex Learning Hub"
+      class="hero-image"
+    >
+
+    <!-- Main Telegram Button -->
+    <a
+      class="telegram-btn"
+      href="https://t.me/+fOtkZ5885xw5MzFk"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      ✈ JOIN TELEGRAM NOW
+    </a>
+
+    <!-- Promoter Section -->
+    <div class="promoted-label">
+      PROMOTED BY VIJAY ADS
+    </div>
+
+    <a
+      class="contact-btn"
+      href="https://t.me/+ygtSAroQxJIzYTRk"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      CONTACT NOW
+    </a>
+
+    <!-- Features -->
+    <section class="features">
+
+      <div class="feature">
+        <h3>LEARN</h3>
+        <p>Build your Forex market knowledge.</p>
+      </div>
+
+      <div class="feature">
+        <h3>EXPLORE</h3>
+        <p>Explore market insights and trading concepts.</p>
+      </div>
+
+      <div class="feature">
+        <h3>RISK AWARENESS</h3>
+        <p>Understand trading risks before making decisions.</p>
+      </div>
+
+    </section>
+
+    <footer>
+      Forex trading involves risk. Educational content only.
+      Always make informed decisions.
+    </footer>
+
+  </main>
+
+</body>
+</html>
